@@ -39,6 +39,14 @@ on:
         description: "Set the kernel sign"
         required: false
         default: "-beta"
+      generate_name_suffix:
+        description: "Append kernel package name suffix"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - true
+          - false
       kernel_auto:
         description: "Auto use the latest kernel"
         required: false
@@ -234,6 +242,7 @@ jobs:
           auto_patch: ${{ inputs.auto_patch }}
           ccache_clear: ${{ inputs.ccache_clear }}
           kernel_sign: ${{ env.kernel_sign }}
+          generate_name_suffix: ${{ inputs.generate_name_suffix }}
           delete_source: true
           docker_hostpath: /builder
           docker_image: ophub/armbian-${{ inputs.docker_image }}:arm64
