@@ -1,8 +1,9 @@
-#==========================================================================
+#===============================================================================
 # Description: Compile mainline s905x4 kernel
 # Copyright (C) 2021 https://github.com/unifreq
+# Copyright (C) 2026 https://github.com/AmakerGame/linux-6.18.y/tree/x96-s905x4
 # Copyright (C) 2021 https://github.com/ophub/kernel
-#==========================================================================
+#===============================================================================
 
 name: Compile mainline s905x4 kernel
 
